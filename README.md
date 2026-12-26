@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="Data Preprocessing &amp; EDA project cover" width="100%">
+</div>
+
 # Data Preprocessing & Exploratory Data Analysis
 
 **Data science coursework | Loan-default classification notebook**
